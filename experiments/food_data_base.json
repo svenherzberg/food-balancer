@@ -1,0 +1,372 @@
+{
+  "per100": {
+    "Haselnusskerne": {
+      "calories": 677.0,
+      "protein": 15.0,
+      "carbs": 17.0,
+      "fat": 61.0,
+      "original_calories": 677.0,
+      "source": "computed_from_food_database"
+    },
+    "Pekannusskerne": {
+      "calories": 740.0,
+      "protein": 9.0,
+      "carbs": 14.0,
+      "fat": 72.0,
+      "original_calories": 740.0,
+      "source": "computed_from_food_database"
+    },
+    "kernige Haferflocken": {
+      "calories": 355.0,
+      "protein": 13.0,
+      "carbs": 60.0,
+      "fat": 7.0,
+      "original_calories": 355.0,
+      "source": "computed_from_food_database"
+    },
+    "geschrotete Leinsamen": {
+      "calories": 566.0,
+      "protein": 18.0,
+      "carbs": 29.0,
+      "fat": 42.0,
+      "original_calories": 566.0,
+      "source": "computed_from_food_database"
+    },
+    "Rapsöl": {
+      "calories": 900.0,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 100.0,
+      "original_calories": 900.0,
+      "source": "computed_from_food_database"
+    },
+    "Ahornsirup": {
+      "calories": 268.0,
+      "protein": 0.0,
+      "carbs": 67.0,
+      "fat": 0.0,
+      "original_calories": 268.0,
+      "source": "computed_from_food_database"
+    },
+    "Nektarine": {
+      "calories": 48.0,
+      "protein": 1.0,
+      "carbs": 11.0,
+      "fat": 0.0,
+      "original_calories": 48.0,
+      "source": "computed_from_food_database"
+    },
+    "Kiwi": {
+      "calories": 60.0,
+      "protein": 1.0,
+      "carbs": 14.0,
+      "fat": 0.0,
+      "original_calories": 60.0,
+      "source": "computed_from_food_database"
+    },
+    "Himbeeren": {
+      "calories": 33.0,
+      "protein": 1.0,
+      "carbs": 5.0,
+      "fat": 1.0,
+      "original_calories": 33.0,
+      "source": "computed_from_food_database"
+    },
+    "getrocknete Cranberrys": {
+      "calories": 337.0,
+      "protein": 0.0,
+      "carbs": 82.0,
+      "fat": 1.0,
+      "original_calories": 337.0,
+      "source": "computed_from_food_database"
+    },
+    "Limette": {
+      "calories": 36.0,
+      "protein": 0.0,
+      "carbs": 9.0,
+      "fat": 0.0,
+      "original_calories": 36.0,
+      "source": "computed_from_food_database"
+    },
+    "körniger Frischkäse (Hüttenkäse, Halbfettstufe)": {
+      "calories": 96.0,
+      "protein": 12.0,
+      "carbs": 3.0,
+      "fat": 4.0,
+      "original_calories": 96.0,
+      "source": "computed_from_food_database"
+    },
+    "Kichererbsennudeln": {
+      "calories": 354.0,
+      "protein": 20.0,
+      "carbs": 55.0,
+      "fat": 6.0,
+      "original_calories": 354.0,
+      "source": "computed_from_food_database"
+    },
+    "Möhre": {
+      "calories": 40.0,
+      "protein": 1.0,
+      "carbs": 9.0,
+      "fat": 0.0,
+      "original_calories": 40.0,
+      "source": "computed_from_food_database"
+    },
+    "Blumenkohl": {
+      "calories": 28.0,
+      "protein": 2.0,
+      "carbs": 5.0,
+      "fat": 0.0,
+      "original_calories": 28.0,
+      "source": "computed_from_food_database"
+    },
+    "Zucchini": {
+      "calories": 16.0,
+      "protein": 1.0,
+      "carbs": 3.0,
+      "fat": 0.0,
+      "original_calories": 16.0,
+      "source": "computed_from_food_database"
+    },
+    "rote Paprika": {
+      "calories": 28.0,
+      "protein": 1.0,
+      "carbs": 6.0,
+      "fat": 0.0,
+      "original_calories": 28.0,
+      "source": "computed_from_food_database"
+    },
+    "Zwiebel": {
+      "calories": 40.0,
+      "protein": 1.0,
+      "carbs": 9.0,
+      "fat": 0.0,
+      "original_calories": 40.0,
+      "source": "computed_from_food_database"
+    },
+    "Knoblauchzehe": {
+      "calories": 144.0,
+      "protein": 6.0,
+      "carbs": 30.0,
+      "fat": 0.0,
+      "original_calories": 144.0,
+      "source": "computed_from_food_database"
+    },
+    "Olivenöl": {
+      "calories": 900.0,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 100.0,
+      "original_calories": 900.0,
+      "source": "computed_from_food_database"
+    },
+    "Dinkelvollkornmehl": {
+      "calories": 346.0,
+      "protein": 12.0,
+      "carbs": 70.0,
+      "fat": 2.0,
+      "original_calories": 346.0,
+      "source": "computed_from_food_database"
+    },
+    "ungesüßter Sojadrink": {
+      "calories": 30.0,
+      "protein": 3.0,
+      "carbs": 0.0,
+      "fat": 2.0,
+      "original_calories": 30.0,
+      "source": "computed_from_food_database"
+    },
+    "Hefeflocken": {
+      "calories": 364.0,
+      "protein": 48.0,
+      "carbs": 34.0,
+      "fat": 4.0,
+      "original_calories": 364.0,
+      "source": "computed_from_food_database"
+    },
+    "Zitronensaft": {
+      "calories": 12.0,
+      "protein": 0.0,
+      "carbs": 3.0,
+      "fat": 0.0,
+      "original_calories": 12.0,
+      "source": "computed_from_food_database"
+    },
+    "Petersilie": {
+      "calories": 53.0,
+      "protein": 3.0,
+      "carbs": 8.0,
+      "fat": 1.0,
+      "original_calories": 53.0,
+      "source": "computed_from_food_database"
+    },
+    "Salz": {
+      "calories": 0.0,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 0.0,
+      "original_calories": 0.0,
+      "source": "computed_from_food_database"
+    },
+    "Pfeffer": {
+      "calories": 223.0,
+      "protein": 11.0,
+      "carbs": 38.0,
+      "fat": 3.0,
+      "original_calories": 223.0,
+      "source": "computed_from_food_database"
+    },
+    "Kohlrabi": {
+      "calories": 32.0,
+      "protein": 2.0,
+      "carbs": 6.0,
+      "fat": 0.0,
+      "original_calories": 32.0,
+      "source": "computed_from_food_database"
+    },
+    "rote Zwiebel": {
+      "calories": 40.0,
+      "protein": 1.0,
+      "carbs": 9.0,
+      "fat": 0.0,
+      "original_calories": 40.0,
+      "source": "computed_from_food_database"
+    },
+    "Putenbrustfilet": {
+      "calories": 110.0,
+      "protein": 23.0,
+      "carbs": 0.0,
+      "fat": 2.0,
+      "original_calories": 110.0,
+      "source": "computed_from_food_database"
+    },
+    "rote Spitzpaprika": {
+      "calories": 28.0,
+      "protein": 1.0,
+      "carbs": 6.0,
+      "fat": 0.0,
+      "original_calories": 28.0,
+      "source": "computed_from_food_database"
+    },
+    "Ei": {
+      "calories": 155.0,
+      "protein": 13.0,
+      "carbs": 1.0,
+      "fat": 11.0,
+      "original_calories": 155.0,
+      "source": "computed_from_food_database"
+    },
+    "Milch (1,5 % Fett)": {
+      "calories": 46.7,
+      "protein": 3.5,
+      "carbs": 4.8,
+      "fat": 1.5,
+      "original_calories": 46.7,
+      "source": "computed_from_food_database"
+    },
+    "Muskatnuss": {
+      "calories": 460.0,
+      "protein": 6.0,
+      "carbs": 28.0,
+      "fat": 36.0,
+      "original_calories": 460.0,
+      "source": "computed_from_food_database"
+    },
+    "Paprikapulver edelsüß": {
+      "calories": 389.0,
+      "protein": 14.0,
+      "carbs": 54.0,
+      "fat": 13.0,
+      "original_calories": 389.0,
+      "source": "computed_from_food_database"
+    },
+    "geriebener Emmentaler (45 % Fett i. Tr.)": {
+      "calories": 368.0,
+      "protein": 29.0,
+      "carbs": 0.0,
+      "fat": 28.0,
+      "original_calories": 368.0,
+      "source": "computed_from_food_database"
+    },
+    "Fett für die Form": {
+      "calories": 900.0,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 100.0,
+      "original_calories": 900.0,
+      "source": "computed_from_food_database"
+    },
+    "Pekannusskerne (oder Walnüsse)": {
+      "calories": 740.0,
+      "protein": 9.0,
+      "carbs": 14.0,
+      "fat": 72.0,
+      "original_calories": 691.0,
+      "source": "computed_from_food_database"
+    },
+    "Limette (Frucht inkl. Saft und Abrieb, ca. 1 Stück)": {
+      "calories": 36.0,
+      "protein": 0.0,
+      "carbs": 9.0,
+      "fat": 0.0,
+      "original_calories": 30.0,
+      "source": "computed_from_food_database"
+    },
+    "Kichererbsennudeln (z. B. Spirelli oder Casarecce)": {
+      "calories": 354.0,
+      "protein": 20.0,
+      "carbs": 55.0,
+      "fat": 6.0,
+      "original_calories": 360.0,
+      "source": "computed_from_food_database"
+    },
+    "Blumenkohl (ohne Grün)": {
+      "calories": 28.0,
+      "protein": 2.0,
+      "carbs": 5.0,
+      "fat": 0.0,
+      "original_calories": 25.0,
+      "source": "computed_from_food_database"
+    },
+    "Petersilie (½ Bund)": {
+      "calories": 53.0,
+      "protein": 3.0,
+      "carbs": 8.0,
+      "fat": 1.0,
+      "original_calories": 36.0,
+      "source": "computed_from_food_database"
+    },
+    "Kohlrabi (2 Stück)": {
+      "calories": 32.0,
+      "protein": 2.0,
+      "carbs": 6.0,
+      "fat": 0.0,
+      "original_calories": 27.0,
+      "source": "computed_from_food_database"
+    },
+    "Ei (1 Stück)": {
+      "calories": 155.0,
+      "protein": 13.0,
+      "carbs": 1.0,
+      "fat": 11.0,
+      "original_calories": 155.0,
+      "source": "computed_from_food_database"
+    },
+    "Muskatnuss (frisch gerieben)": {
+      "calories": 460.0,
+      "protein": 6.0,
+      "carbs": 28.0,
+      "fat": 36.0,
+      "original_calories": 525.0,
+      "source": "computed_from_food_database"
+    },
+    "Petersilie (¼ Bund)": {
+      "calories": 53.0,
+      "protein": 3.0,
+      "carbs": 8.0,
+      "fat": 1.0,
+      "original_calories": 36.0,
+      "source": "computed_from_food_database"
+    }
+  }
+}

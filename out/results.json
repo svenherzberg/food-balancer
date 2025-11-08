@@ -1,0 +1,263 @@
+{
+  "recipes": [
+    {
+      "title": "Pfannen-Granola mit Limettenhüttenkäse",
+      "servings": 2,
+      "total_macros": {
+        "calories": 942.8,
+        "protein": 60.2,
+        "carbs": 99.5,
+        "fat": 33.8
+      },
+      "per_person_macros": {
+        "calories": 471.4,
+        "protein": 30.1,
+        "carbs": 49.8,
+        "fat": 16.9
+      },
+      "ingredients": [
+        {
+          "amount": 10,
+          "unit": "g",
+          "name": "Haselnusskerne"
+        },
+        {
+          "amount": 10,
+          "unit": "g",
+          "name": "Pekannusskerne (oder Walnüsse)"
+        },
+        {
+          "amount": 50,
+          "unit": "g",
+          "name": "kernige Haferflocken"
+        },
+        {
+          "amount": 5,
+          "unit": "g",
+          "name": "geschrotete Leinsamen"
+        },
+        {
+          "amount": 5,
+          "unit": "g",
+          "name": "Rapsöl"
+        },
+        {
+          "amount": 20,
+          "unit": "g",
+          "name": "Ahornsirup"
+        },
+        {
+          "amount": 150,
+          "unit": "g",
+          "name": "Nektarine"
+        },
+        {
+          "amount": 80,
+          "unit": "g",
+          "name": "Kiwi"
+        },
+        {
+          "amount": 100,
+          "unit": "g",
+          "name": "Himbeeren"
+        },
+        {
+          "amount": 10,
+          "unit": "g",
+          "name": "getrocknete Cranberrys"
+        },
+        {
+          "amount": 80,
+          "unit": "g",
+          "name": "Limette (Frucht inkl. Saft und Abrieb, ca. 1 Stück)"
+        },
+        {
+          "amount": 400,
+          "unit": "g",
+          "name": "körniger Frischkäse (Hüttenkäse, Halbfettstufe)"
+        }
+      ]
+    },
+    {
+      "title": "Bunter Gemüseauflauf mit Kichererbsennudeln",
+      "servings": 2,
+      "total_macros": {
+        "calories": 435.6,
+        "protein": 23.2,
+        "carbs": 43.8,
+        "fat": 18.6
+      },
+      "per_person_macros": {
+        "calories": 217.8,
+        "protein": 11.6,
+        "carbs": 21.9,
+        "fat": 9.3
+      },
+      "ingredients": [
+        {
+          "amount": 120,
+          "unit": "g",
+          "name": "Kichererbsennudeln (z. B. Spirelli oder Casarecce)"
+        },
+        {
+          "amount": 150,
+          "unit": "g",
+          "name": "Möhre"
+        },
+        {
+          "amount": 300,
+          "unit": "g",
+          "name": "Blumenkohl (ohne Grün)"
+        },
+        {
+          "amount": 150,
+          "unit": "g",
+          "name": "Zucchini"
+        },
+        {
+          "amount": 100,
+          "unit": "g",
+          "name": "rote Paprika"
+        },
+        {
+          "amount": 80,
+          "unit": "g",
+          "name": "Zwiebel"
+        },
+        {
+          "amount": 5,
+          "unit": "g",
+          "name": "Knoblauchzehe"
+        },
+        {
+          "amount": 10,
+          "unit": "g",
+          "name": "Olivenöl"
+        },
+        {
+          "amount": 10,
+          "unit": "g",
+          "name": "Dinkelvollkornmehl"
+        },
+        {
+          "amount": 400,
+          "unit": "g",
+          "name": "ungesüßter Sojadrink"
+        },
+        {
+          "amount": 10,
+          "unit": "g",
+          "name": "Hefeflocken"
+        },
+        {
+          "amount": 10,
+          "unit": "g",
+          "name": "Zitronensaft"
+        },
+        {
+          "amount": 25,
+          "unit": "g",
+          "name": "Petersilie (½ Bund)"
+        },
+        {
+          "amount": 2,
+          "unit": "g",
+          "name": "Salz"
+        },
+        {
+          "amount": 1,
+          "unit": "g",
+          "name": "Pfeffer"
+        }
+      ]
+    },
+    {
+      "title": "Kohlrabigratin mit Putenstreifen",
+      "servings": 2,
+      "total_macros": {
+        "calories": 971.1,
+        "protein": 96.5,
+        "carbs": 31.2,
+        "fat": 51.2
+      },
+      "per_person_macros": {
+        "calories": 485.6,
+        "protein": 48.2,
+        "carbs": 15.6,
+        "fat": 25.6
+      },
+      "ingredients": [
+        {
+          "amount": 800,
+          "unit": "g",
+          "name": "Kohlrabi (2 Stück)"
+        },
+        {
+          "amount": 150,
+          "unit": "g",
+          "name": "rote Zwiebel"
+        },
+        {
+          "amount": 250,
+          "unit": "g",
+          "name": "Putenbrustfilet"
+        },
+        {
+          "amount": 10,
+          "unit": "g",
+          "name": "Rapsöl"
+        },
+        {
+          "amount": 120,
+          "unit": "g",
+          "name": "rote Spitzpaprika"
+        },
+        {
+          "amount": 60,
+          "unit": "g",
+          "name": "Ei (1 Stück)"
+        },
+        {
+          "amount": 200,
+          "unit": "g",
+          "name": "Milch (1,5 % Fett)"
+        },
+        {
+          "amount": 1,
+          "unit": "g",
+          "name": "Muskatnuss (frisch gerieben)"
+        },
+        {
+          "amount": 1,
+          "unit": "g",
+          "name": "Paprikapulver edelsüß"
+        },
+        {
+          "amount": 2,
+          "unit": "g",
+          "name": "Salz"
+        },
+        {
+          "amount": 1,
+          "unit": "g",
+          "name": "Pfeffer"
+        },
+        {
+          "amount": 100,
+          "unit": "g",
+          "name": "geriebener Emmentaler (45 % Fett i. Tr.)"
+        },
+        {
+          "amount": 15,
+          "unit": "g",
+          "name": "Petersilie (¼ Bund)"
+        },
+        {
+          "amount": 5,
+          "unit": "g",
+          "name": "Fett für die Form"
+        }
+      ]
+    }
+  ]
+}

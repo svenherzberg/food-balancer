@@ -1,0 +1,2 @@
+# No external dependencies required for this minimal example
+# If you want type checking and dataclasses support, these are built-in in Python 3.8+
